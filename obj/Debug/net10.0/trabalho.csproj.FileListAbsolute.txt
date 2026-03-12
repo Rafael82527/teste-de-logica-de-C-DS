@@ -1,0 +1,14 @@
+D:\2DS\trabalho\bin\Debug\net10.0\trabalho.exe
+D:\2DS\trabalho\bin\Debug\net10.0\trabalho.deps.json
+D:\2DS\trabalho\bin\Debug\net10.0\trabalho.runtimeconfig.json
+D:\2DS\trabalho\bin\Debug\net10.0\trabalho.dll
+D:\2DS\trabalho\bin\Debug\net10.0\trabalho.pdb
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.AssemblyInfoInputs.cache
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.AssemblyInfo.cs
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.csproj.CoreCompileInputs.cache
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.dll
+D:\2DS\trabalho\obj\Debug\net10.0\refint\trabalho.dll
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.pdb
+D:\2DS\trabalho\obj\Debug\net10.0\trabalho.genruntimeconfig.cache
+D:\2DS\trabalho\obj\Debug\net10.0\ref\trabalho.dll
